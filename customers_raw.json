@@ -1,0 +1,219 @@
+[
+  {
+    "_id": "C001",
+    "name": "Customer 1",
+    "city": "Bengaluru",
+    "signup_date": "2025-05-19",
+    "segment": "VIP"
+  },
+  {
+    "_id": "C002",
+    "name": "Customer 2",
+    "city": "Delhi",
+    "signup_date": "2025-01-13",
+    "segment": "regular"
+  },
+  {
+    "_id": "C003",
+    "name": "Customer 3",
+    "city": "Bengaluru",
+    "signup_date": "2025-03-15",
+    "segment": "vip"
+  },
+  {
+    "_id": "C004",
+    "name": "Customer 4",
+    "city": "Bengaluru",
+    "signup_date": "2025-03-26",
+    "segment": "vip"
+  },
+  {
+    "_id": "C005",
+    "name": "Customer 5",
+    "city": "Gurugram",
+    "signup_date": "2025-03-07",
+    "segment": "regular"
+  },
+  {
+    "_id": "C006",
+    "name": "Customer 6",
+    "city": "Bengaluru",
+    "signup_date": "2025-01-23",
+    "segment": "vip"
+  },
+  {
+    "_id": "C007",
+    "name": "Customer 7",
+    "city": "Mumbai",
+    "signup_date": "2025-02-19",
+    "segment": "vip"
+  },
+  {
+    "_id": "C008",
+    "name": "Customer 8",
+    "city": "Mumbai",
+    "signup_date": "2025-03-03",
+    "segment": "vip"
+  },
+  {
+    "_id": "C009",
+    "name": "Customer 9",
+    "city": "Delhi",
+    "signup_date": "2025-02-23",
+    "segment": "Regular"
+  },
+  {
+    "_id": "C010",
+    "name": "Customer 10",
+    "city": "Delhi",
+    "signup_date": "2025-04-30",
+    "segment": "VIP"
+  },
+  {
+    "_id": "C011",
+    "name": "Customer 11",
+    "city": "Bengaluru",
+    "signup_date": "2025-01-29",
+    "segment": "VIP"
+  },
+  {
+    "_id": "C012",
+    "name": "Customer 12",
+    "city": "Mumbai",
+    "signup_date": "2025-04-12",
+    "segment": "vip"
+  },
+  {
+    "_id": "C013",
+    "name": "Customer 13",
+    "city": "Bengaluru",
+    "signup_date": "2025-04-19",
+    "segment": "Regular"
+  },
+  {
+    "_id": "C014",
+    "name": "Customer 14",
+    "city": "Delhi",
+    "signup_date": "2025-06-21",
+    "segment": "vip"
+  },
+  {
+    "_id": "C015",
+    "name": "Customer 15",
+    "city": "Gurugram",
+    "signup_date": "2025-04-29",
+    "segment": "regular"
+  },
+  {
+    "_id": "C016",
+    "name": "Customer 16",
+    "city": "Gurugram",
+    "signup_date": "2025-03-30",
+    "segment": "Regular"
+  },
+  {
+    "_id": "C017",
+    "name": "Customer 17",
+    "city": "Mumbai",
+    "signup_date": "2025-06-30",
+    "segment": "VIP"
+  },
+  {
+    "_id": "C018",
+    "name": "Customer 18",
+    "city": "Gurugram",
+    "signup_date": "2025-03-09",
+    "segment": "regular"
+  },
+  {
+    "_id": "C019",
+    "name": "Customer 19",
+    "city": "Gurugram",
+    "signup_date": "2025-04-21",
+    "segment": "regular"
+  },
+  {
+    "_id": "C020",
+    "name": "Customer 20",
+    "city": "Mumbai",
+    "signup_date": "2025-01-17",
+    "segment": "regular"
+  },
+  {
+    "_id": "C021",
+    "name": "Customer 21",
+    "city": "Delhi",
+    "signup_date": "2025-06-25",
+    "segment": "VIP"
+  },
+  {
+    "_id": "C022",
+    "name": "Customer 22",
+    "city": "Delhi",
+    "signup_date": "2025-02-12",
+    "segment": "vip"
+  },
+  {
+    "_id": "C023",
+    "name": "Customer 23",
+    "city": "Mumbai",
+    "signup_date": "2025-02-16",
+    "segment": "Regular"
+  },
+  {
+    "_id": "C024",
+    "name": "Customer 24",
+    "city": "Gurugram",
+    "signup_date": "2025-01-17",
+    "segment": "Regular"
+  },
+  {
+    "_id": "C025",
+    "name": "Customer 25",
+    "city": "Mumbai",
+    "signup_date": "2025-05-17",
+    "segment": "vip"
+  },
+  {
+    "_id": "C026",
+    "name": "Customer 26",
+    "city": "Gurugram",
+    "signup_date": "2025-06-23",
+    "segment": "vip"
+  },
+  {
+    "_id": "C027",
+    "name": "Customer 27",
+    "city": "Bengaluru",
+    "signup_date": "2025-06-25",
+    "segment": "regular"
+  },
+  {
+    "_id": "C028",
+    "name": "Customer 28",
+    "city": "Bengaluru",
+    "signup_date": "2025-05-21",
+    "segment": "vip"
+  },
+  {
+    "_id": "C029",
+    "name": "Customer 29",
+    "city": "Bengaluru",
+    "signup_date": "2025-01-21",
+    "segment": "regular"
+  },
+  {
+    "_id": "C030",
+    "name": "Customer 30",
+    "city": "Mumbai",
+    "signup_date": "2025-03-28",
+    "segment": "vip"
+  },
+  {
+    "_id": "C005",
+    "name": "Customer 5",
+    "city": "Gurugram",
+    "signup_date": "2025-03-07",
+    "segment": "regular"
+  }
+]
