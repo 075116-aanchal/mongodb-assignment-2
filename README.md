@@ -23,3 +23,10 @@ mongoimport --db quickcommerce_db --collection customers --file customers_clean.
 mongoimport --db quickcommerce_db --collection orders --file orders_clean.json --jsonArray
 mongosh < mongodb_analysis.js
 ```
+
+
+<img width="1860" height="227" alt="image" src="https://github.com/user-attachments/assets/704c3957-750b-43df-bffb-a1f0215b3b5a" />
+
+<img width="936" height="600" alt="image" src="https://github.com/user-attachments/assets/1bab48e3-9e9b-4856-b210-d34eb63aa79b" />
+
+<img width="953" height="588" alt="image" src="https://github.com/user-attachments/assets/bb1522af-1ca8-4913-85b9-c41f44b05d25" />
